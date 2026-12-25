@@ -63,7 +63,7 @@ Recommendations
 
 > **Customer Shopping Behavior Dashboard**
 
-<img width="1417" height="787" alt="customer_shopping_behavior_analysis_dashboard" src=""D:\Projects_Data _Analysis\Customer Shopping Behavior Analysis\customer_shopping_behavior.png"" />
+<img width="1417" height="787" alt="customer_shopping_behavior_analysis_dashboard" src="D:\Projects_Data _Analysis\Customer Shopping Behavior Analysis\customer_shopping_behavior.png" />
 
 
 
