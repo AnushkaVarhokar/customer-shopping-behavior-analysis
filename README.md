@@ -130,25 +130,29 @@ Dashboard visuals include:
 
 ## 💡 Key Insights
 
-- Clothing generated the highest revenue among all product categories.
-- Young customers contributed the highest sales and revenue.
-- Approximately 73% of customers were non-subscribers.
-- The average purchase amount was **$59.76**.
-- The average customer review rating was **3.75**.
-- Accessories ranked as the second-best performing category.
-- Interactive filters allow detailed customer behavior analysis.
+- Clothing generated the most revenue ($104,264, about 45%), followed by Accessories ($74,200, about 32%).
+- The Young group (18–31) contributed the most revenue (about 27%), mainly because it has the most customers. Average purchase was similar across age groups ($59–60).
+- 73% of customers were non-subscribers.
+- Subscribers and non-subscribers spent about the same on average ($59.49 vs $59.87).
+- The average purchase amount was $59.76 and the average review rating was 3.75.
 
 ---
 
 ## ✅ Business Recommendations
 
-- Focus marketing campaigns on young customers.
-- Increase inventory for Clothing and Accessories.
-- Expand the customer subscription program.
-- Improve customer satisfaction by analyzing product reviews.
-- Use customer segmentation for personalized marketing campaigns.
+- Prioritize stock availability for Clothing and Accessories, which bring in about 77% of revenue.
+- Review the value of the subscription program before expanding it, since subscribers do not spend more per purchase.
+- Test age-targeted campaigns on a small scale and measure the results before increasing the budget.
 
 ---
+
+## ⚠️ Limitations
+
+- No female customer in this dataset subscribes or receives a discount, which is unusual and may mean the data is synthetic or not representative.
+- These are descriptive comparisons and do not show cause and effect.
+
+---
+
 
 ## 📁 Repository Structure
 
