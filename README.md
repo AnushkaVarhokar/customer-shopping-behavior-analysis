@@ -61,7 +61,8 @@ Recommendations
 
 > **Customer Shopping Behavior Dashboard**
 
-<img width="1352" height="736" alt="customer_shopping_behavior" src="https://github.com/user-attachments/assets/314169c8-3c58-47ab-9836-6074e0d99967" />
+<img width="1340" height="732" alt="Customer_Shopping_Behavior_Analysis_Dashboard png2" src="https://github.com/user-attachments/assets/7b87ab2f-ead5-4657-8fc1-9b9bdc38f59a" />
+
 
 
 
@@ -155,26 +156,14 @@ Dashboard visuals include:
 ## 📁 Repository Structure
 
 ```
-Customer-Shopping-Behavior-Analysis/
-│
-├── data/
-│   └── customer_shopping_behavior.csv
-│
-├── notebooks/
-│   └── Customer_Behavior_Analysis.ipynb
-│
-├── sql/
-│   └── customer_behavior_analysis.sql
-│
-├── dashboard/
-│   └── Customer_Behavior_Dashboard.pbix
-│
-├── report/
-│   └── Customer_Shopping_Behavior_Report.pdf
-│
+customer-shopping-behavior-analysis/
+├── customer_shopping_behavior.csv
+├── Customer_Behavior_Analysis.ipynb
+├── customer_behavior_sql_queries.sql
+├── Customer_Behavior_Analysis_Dashbaord.pbix
+├── customer_shopping_behavior_analysis_dashboard.png
+├── LICENSE
 └── README.md
-```
-
 ---
 
 ## 📚 Dataset
