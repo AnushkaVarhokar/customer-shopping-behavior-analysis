@@ -164,8 +164,9 @@ customer-shopping-behavior-analysis/
 ├── customer_shopping_behavior_analysis_dashboard.png
 ├── LICENSE
 └── README.md
----
+```
 
+---
 ## 📚 Dataset
 
 - **Domain:** Retail / E-commerce
