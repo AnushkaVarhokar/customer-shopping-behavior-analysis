@@ -202,7 +202,7 @@ Customer-Shopping-Behavior-Analysis/
 
 B.Tech – Computer Science Engineering (Data Science)
 
-📧 Email: varhokaranushka@gmaiil.com
+📧 Email: varhokaranushka@gmail.com
 
 🔗 LinkedIn: https://www.linkedin.com/in/anushka-varhokar-a85996340
 
