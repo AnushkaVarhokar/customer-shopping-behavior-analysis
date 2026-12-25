@@ -30,11 +30,9 @@ The goal is to transform raw customer data into meaningful business insights tha
 
 - Python
 - Pandas
-- NumPy
 - PostgreSQL
 - SQL
 - Power BI
-- Microsoft Excel
 - SQLAlchemy
 
 ---
